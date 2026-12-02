@@ -37,6 +37,4 @@ Also beware that some noise sources are worse than others, and noise such as the
 
 </details>
 
-<figure><img src="../.gitbook/assets/do-more-with-plugins2x.png" alt="MuseHub: Do more with plugins. Find effects for Audacity on MuseHub."><figcaption></figcaption></figure>
-
-<a href="https://www.musehub.com/category/plugin/voice-and-podcasting?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-loudness" class="button primary">Browse voice and podcasting plugins</a>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="https://www.musehub.com/category/plugin/voice-and-podcasting?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-loudness" class="button primary">Browse voice and podcasting plugins</a></td><td><a href="../.gitbook/assets/musehub-card-16x9.png">musehub-card-16x9.png</a></td><td><a href="https://www.musehub.com/category/plugin/voice-and-podcasting?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-loudness">https://www.musehub.com/category/plugin/voice-and-podcasting?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-loudness</a></td></tr></tbody></table>

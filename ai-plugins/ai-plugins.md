@@ -41,6 +41,4 @@ Technically, NVIDIA Broadcast isn't a plugin but a virtual device. You will find
 
 </details>
 
-<figure><img src="../.gitbook/assets/do-more-with-plugins2x.png" alt="MuseHub: Do more with plugins. Find effects for Audacity on MuseHub."><figcaption></figcaption></figure>
-
-<a href="https://www.musehub.com/category/plugin/ai-powered-plugins?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-ai" class="button primary">Browse AI plugins</a>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><a href="https://www.musehub.com/category/plugin/ai-powered-plugins?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-ai" class="button primary">Browse AI plugins</a></td><td><a href="../.gitbook/assets/musehub-card-16x9.png">musehub-card-16x9.png</a></td><td><a href="https://www.musehub.com/category/plugin/ai-powered-plugins?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-ai">https://www.musehub.com/category/plugin/ai-powered-plugins?utm_source=AU&#x26;utm_medium=referral&#x26;utm_campaign=MH_WW_REF_AU_WEB_ALL_231126_crosslink&#x26;utm_content=plugins-ai</a></td></tr></tbody></table>
