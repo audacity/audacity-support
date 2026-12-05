@@ -67,23 +67,17 @@ One problem when copying records is that a loud click in one channel can cause N
 
 ### Export multiple files
 
-The final step involves creating multiple audio files from the Audacity project.
+Use the labels you added to export each song as a separate audio file.
 
-1. Click on **File > Export >** [**Export Multiple...**](https://manual.audacityteam.org/man/export\_multiple.html).
-2. Click the **Choose...** button and pick the place where your exported tracks will be saved.
-3. Choose the export **Format** from the drop-down menu:
-   * for CD burning choose 16-bit [_**WAV**_](https://manual.audacityteam.org/man/glossary.html#wav) if using Windows or Linux or [_**AIFF**_](https://manual.audacityteam.org/man/glossary.html#aiff) if you are using a Mac
-   * for loading into an MP3 player, choose [_**MP3**_](https://manual.audacityteam.org/man/glossary.html#mp3)
-   * for loading into Apple Music/iTunes/iPod you can export as WAV and use Apple Music/iTunes to convert the WAVs to [_**AAC**_](https://manual.audacityteam.org/man/glossary.html#aac) or MP3.
-4. Under _Split Files Based On_:
-   * ![selected radio button](https://manual.audacityteam.org/m/images/7/7e/radioselected.png) **Labels** should be checked
-   * ![unchecked checkbox](https://manual.audacityteam.org/m/images/a/a8/checkboxnotchecked.png) **Include audio before first label** should be unchecked, as there is no audio before the first label
-5. Under _Name Files_:
-   * ![selected radio button](https://manual.audacityteam.org/m/images/7/7e/radioselected.png) **Using Label/Track Name** should be checked.
-6. Click the **Export** button.
-7. [Metadata Editor](https://manual.audacityteam.org/man/metadata\_editor.html) will appear for the first song. The Track Title and Track Number will be pre-filled from the labels, but you can enter any additional information for that song that you wish (for example, Artist Name and Album Title).
-8. Click the OK button in the Metadata Editor (**not** the Save button).
-9. Metadata Editor will appear for the next and the subsequent songs; as before, enter any additional information and click "OK" for each window. When you click "OK" on the window for the last song, all the files will export.
+1. Open **File > [Export Audio](https://manual.audacityteam.org/man/file_export_dialog.html)**. If Audacity asks where to export, choose the option to export to your computer.
+2. Choose a destination under **Folder** and select the output **Format**. For example, use 16-bit PCM WAV for uncompressed audio or MP3 for smaller files.
+3. Under **Export Range**, select **Multiple Files**.
+4. Under **Split files based on**, select **Labels**. Leave **Include audio before first label** unchecked if the first label already marks the start of the audio you want to export.
+5. Under **Name files**, select **Using Label/Track Name** to name each file from its label.
+6. Click **Export**. If the **Metadata Editor** opens, review the tags and click **OK** to continue.
+
+See [Exporting multiple audio files](https://manual.audacityteam.org/man/export_multiple.html) for more options.
+
 
 ### Backup
 
