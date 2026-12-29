@@ -163,3 +163,32 @@ If the sum of the fixed width and the instantaneous modulation amount is outside
 
 </details>
 
+## PA Check
+
+Generates test signals to check a sound system before the audience arrives: left and right, polarity, a sweep and bass steps.
+
+{% embed url="https://github.com/akarievents/audacity-pa-check" %}
+Download page
+{% endembed %}
+
+<details>
+
+<summary>Details</summary>
+
+Author: [Akari Events](https://akari-events.de/en/), Berlin\
+License: MIT
+
+Add a stereo track, then choose **Generate > PA Check** (in Audacity 4 under **Generate > Nyquist**). The complete check takes about a minute:
+
+* Pink noise on the left, then on the right. Shows swapped cables and a side that sounds different.
+* Bass noise in phase, then with the right side flipped. The first one has to be louder. If the second one is, one loudspeaker is wired the wrong way round.
+* A sweep from 20 Hz to 20 kHz. Finds things that rattle.
+* Bass steps at 125, 100, 80, 63, 50, 40 and 31.5 Hz. Shows how low the system goes.
+
+Every signal can also be generated on its own, with an adjustable level. Export the track once and play it from any player.
+
+The same signals run [in the browser](https://akari-events.de/en/speaker-test/).
+
+![The complete check in Audacity](../../.gitbook/assets/pa-check.png)
+
+</details>
